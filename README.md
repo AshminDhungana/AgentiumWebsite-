@@ -1,8 +1,10 @@
-# Agentium
+# Agentium Website
 
-Agentium is a modern, responsive landing page for an AI automation platform, built with React, Vite, and Tailwind CSS.
+Agentium Website is a modern, responsive landing page for the Agentium Project, built with React, Vite, and Tailwind CSS.
 
 **🔗 Live Site:** [https://agentium-site.vercel.app/](https://agentium-site.vercel.app/)
+
+**🔗 Agentium Project:** [https://github.com/AshminDhungana/Agentium.git](https://github.com/AshminDhungana/Agentium.git)
 
 ![Agentium Screenshot](public/image.png)
 
